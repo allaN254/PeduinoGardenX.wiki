@@ -1,0 +1,25 @@
+# Welcome to the PeduinoGardenX wiki!
+
+PeduinoGardenX is an Open Source platform and system that seeks to provide opportunities, education and invest in marginalised young people covering mainly BigData, electro-automation, Computer and Microprocessor  Programming , 3D designs and animations with the aim of providing solutions and open-source contents in the above areas. We are open to work with any person especially young men and women with and without any skills in the above areas. We have worked with Tunapanda Institute, a US based  501(c)3 organisation working in Nairobi, Kenya teaching  marginalised young people advanced computer programming, digital designs and innovations, to teach the basics on the above areas. We plan to work more with Tunapanda, to reach more of this generation especially girls and young mothers.
+
+As the world increases in population, the need to balance between housing and food production is becoming a daily necessity that is calling to be planned for every day. Globally, currently, more than half the world’s people live in cities: 54% in 2014, a proportion that is expected to increase to 66% by 2050. According to the World Bank’s 2011 estimates, over 90% of urban growth is occurring in the developing world, adding an estimated 70 million new residents to urban areas each year. During the next two decades, the urban population of the world’s two poorest regions — South Asia and Sub-Saharan Africa — is expected to double. Nevertheless the key concern is that approximately a quarter of the world’s urban population lives in slums (UN-Habitat, 2013). Given these ongoing demographic trends, there is an on-growing need that more people be offered opportunities to acquire technological and entrepreneurial skills that will help them come up with methods and paths to harmonize the two sectors.
+
+Tunapanda Institute offer an 3 Months intensive training teaching advanced computer programming, digital designs, entrepreneurship and innovation while creating content to teach others around the world . In the process of training therer rise so much need for more physical tangible projects that are commercially self sustained. PeduinoGardenX would like to offer a platform and system where they devise more of these projects, while they develop more skills in BigData, electro-automation, Computer and Microprocessor  Programming , 3D designs and animations as mentioned in the first paragraph. We plan offer;
+1.  schools and higher learning institutions easy ways to teach various topics using our free contents while keeping their students financially self sustained, 
+2. easy ways for different institutions and household to produce more food and manage their wastes  without worrying about their housing plans, and 
+3. Continued bridging of digital divides.
+
+Even those who live in rural areas, where land is believed to be enough, they still have the same problem. Increased number of children is making the parents to divide up the land, a situation that reduce the agricultural land \previously depended on. In this case, many of the affected people struggle to migrate to urban areas to do other jobs, since farming become an unsustainable economic activity to them. Looking  into the future. What do we do to continue feeding the ever rising Population while ensuring that we give chance for more houses to be built. 
+
+Is is from this assumption that  PeduinoGardenX  would like to come in. We believe that there a lot of potential among among the large population of youths to The main aim of the project is to utilize the roof part of the house in Nairobi and it environs to start with then scale to other area.Our system are designed to cover much of  grocery cost, this is meant to say that we will grow what you choose. With our technical and sales team, we will handle the design and follow ups. The system will be  automated  for  convenience. In initial stage the project will focus on scaling through making of the first system successful and use the system to teach programming micro-processors and related projects. As PeduinoGardenX would like to teach people to what they things they can relate to in electronic world.
+
+How the project will work?
+The project will control the state of the plant by sensing several environmental parameters;
+Soil moisture 
+Temperature + Humidity + Light
+Then it will use different types of actuators to modify the state of the plants by irrigating them or activating lights and oxygen pumps:
+Water pump + Droppers for Drip Irrigation 
+Electro valve + Sprinkler for Sprinkling (Outdoor kit)
+
+The nodes will send periodically the information to the Gateway that will upload the data to a web server by using any of the available wireless interfaces (WiFi, GPRS, 3G). The system will also be made to work with 220V (Europe) and 110V (US) and 240V (Kenya). It will use a web application that will allow to store in a database the information gathered and visualize it through a web browser and android devices.
+
